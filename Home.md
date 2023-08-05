@@ -1,0 +1,4 @@
+Welcome to the PokemonWidget wiki!
+
+                                   WELCOME TO THE WIKI, CHIEF!
+We're glad you're here! We're striving to be the best resource about the [Pokémon World](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_World) on the net, so we cover all aspects of [Nintendo](https://pokemon.fandom.com/wiki/Nintendo)'s smash hit. Whatever knowledge you have—whether it's about the anime, card game, video game or movies—everything is welcome here. Just [sign up](https://pokemon.fandom.com/wiki/Special:Signup) for a totally free account and start contributing today! If you run into problems, be sure to give [one of our admins](https://pokemon.fandom.com/wiki/Special:ListAdmins) a shout! Oh, and don't forget to visit our [guidelines](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_Wiki:Guidelines) and [Manual of Style](https://pokemon.fandom.com/wiki/Pok%C3%A9mon_Wiki:Manual_of_Style) to get some tips on the best ways you can help us grow this database!
